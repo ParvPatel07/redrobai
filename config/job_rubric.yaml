@@ -1,0 +1,70 @@
+# Job rubric for ranking (edit when official JD is released)
+title: "AI-Forward HR Manager"
+target_role_families:
+  - hr manager
+  - people operations
+  - talent partner
+  - hr business partner
+  - human resources
+  - head of hr
+  - director of hr
+  - vp hr
+  - chief people officer
+
+# HR-adjacent roles — partial credit only
+adjacent_role_families:
+  - talent acquisition
+  - recruiter
+  - people analytics
+  - hr analyst
+  - organizational development
+  - employee relations
+  - compensation and benefits
+  - learning and development
+
+# Roles that are over-qualified or wrong track for this JD
+penalized_role_families:
+  - machine learning engineer
+  - ml engineer
+  - senior machine learning engineer
+  - junior ml engineer
+  - data scientist
+  - ai engineer
+  - search engineer
+  - recommendation systems engineer
+  - backend engineer
+  - software engineer
+  - data engineer
+  - nlp engineer
+  - computer vision engineer
+
+min_years_experience: 3
+max_years_experience: 20
+
+ai_core_skills:
+  - nlp
+  - fine-tuning llms
+  - lora
+  - prompt engineering
+  - generative ai
+  - llms
+  - chatgpt
+  - hr analytics
+  - people analytics
+  - speech recognition
+  - tts
+  - image classification
+  - weights & biases
+  - milvus
+  - gans
+  - statistical modeling
+  - bentoml
+
+# Generic template phrases injected into fake profiles
+boilerplate_summary_markers:
+  - "marketing manager roles"
+  - "lately i've been curious about how ai tools could augment my work"
+  - "experimented with chatgpt and a few other tools for productivity"
+  - "my professional background is in marketing manager"
+  - "i'm a marketing manager with substantial experience"
+  - "open to roles where i can apply my domain expertise alongside emerging ai capabilities"
